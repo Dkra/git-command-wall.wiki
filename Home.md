@@ -1,5 +1,3 @@
-Welcome to the git-command-wall wiki!
-
 The goal of this repo is for "gain git command knowledge" and "easy to search" command description!
 
 
